@@ -1,5 +1,5 @@
-# Project-Melnikova
-project-melnikova
+# Project-Melnikova-Trufanov
+project-melnikova-trufanov
 ## Возможности
 - Добавление и редактирование записей.
 - Просмотр и сортировка записей.

@@ -1,2 +1,2 @@
-print('Привет из ветки conflict')
+print('Привет из ветки main')
 print('Версия 2')
